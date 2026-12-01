@@ -1,5 +1,5 @@
 {
-  "version": 486,
+  "version": 487,
   "state": {
     "users": [
       {
@@ -971,6 +971,13 @@
             "quantity": 1,
             "date": "2026-07-24",
             "recipient": "Genet ( brand photo model )"
+          },
+          {
+            "id": "acwi0d71",
+            "byUserId": "u5",
+            "district": "addis_ababa",
+            "quantity": 30,
+            "date": "2026-12-01"
           }
         ]
       },
