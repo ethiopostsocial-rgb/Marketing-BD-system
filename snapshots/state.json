@@ -1,5 +1,5 @@
 {
-  "version": 545,
+  "version": 546,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Medium gift Bags",
+        "category": "Giveaway",
+        "unit": "pcs",
+        "totalQuantity": 600,
+        "id": "g8dk78ti",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Christmas lights",
         "category": "Other",
