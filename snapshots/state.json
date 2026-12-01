@@ -1,5 +1,5 @@
 {
-  "version": 570,
+  "version": 571,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Christmas tree",
+        "category": "Display",
+        "unit": "pcs",
+        "totalQuantity": 1,
+        "id": "a1b3vsez",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Sticky notes",
         "category": "Giveaway",
