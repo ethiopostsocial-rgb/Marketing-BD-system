@@ -1,5 +1,5 @@
 {
-  "version": 548,
+  "version": 549,
   "state": {
     "users": [
       {
@@ -584,7 +584,15 @@
         "id": "l8o98e2b",
         "createdAt": "2026-12-01",
         "createdBy": "u5",
-        "distributions": []
+        "distributions": [
+          {
+            "id": "9jkoejmr",
+            "byUserId": "u5",
+            "district": "north_1",
+            "quantity": 2,
+            "date": "2026-12-01"
+          }
+        ]
       },
       {
         "name": "Large gift bags",
