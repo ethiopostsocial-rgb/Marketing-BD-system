@@ -1,5 +1,5 @@
 {
-  "version": 525,
+  "version": 526,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Decor Rivan",
+        "category": "Print",
+        "unit": "pcs",
+        "totalQuantity": 6,
+        "id": "q9ypmld2",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Large Agenda",
         "category": "Giveaway",
