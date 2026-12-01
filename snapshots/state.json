@@ -1,5 +1,5 @@
 {
-  "version": 527,
+  "version": 528,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Christmas lights",
+        "category": "Other",
+        "unit": "pcs",
+        "totalQuantity": 6,
+        "id": "tly9g2cl",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Balloon Inflator",
         "category": "Other",
