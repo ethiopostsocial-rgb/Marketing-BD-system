@@ -1,5 +1,5 @@
 {
-  "version": 490,
+  "version": 491,
   "state": {
     "users": [
       {
@@ -997,6 +997,13 @@
             "id": "yb7bu0gp",
             "byUserId": "u5",
             "district": "east",
+            "quantity": 10,
+            "date": "2026-12-01"
+          },
+          {
+            "id": "l3c9b728",
+            "byUserId": "u5",
+            "district": "west",
             "quantity": 10,
             "date": "2026-12-01"
           }
