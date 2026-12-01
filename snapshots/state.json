@@ -1,5 +1,5 @@
 {
-  "version": 575,
+  "version": 576,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Black label whisky",
+        "category": "Giveaway",
+        "unit": "pcs",
+        "totalQuantity": 1,
+        "id": "uzqbvt81",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Gold label whisky",
         "category": "Giveaway",
