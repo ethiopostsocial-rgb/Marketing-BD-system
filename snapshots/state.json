@@ -1,5 +1,5 @@
 {
-  "version": 546,
+  "version": 547,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Large gift bags",
+        "category": "Giveaway",
+        "unit": "pcs",
+        "totalQuantity": 900,
+        "id": "1pp88fp3",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Medium gift Bags",
         "category": "Giveaway",
