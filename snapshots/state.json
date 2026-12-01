@@ -1,5 +1,5 @@
 {
-  "version": 574,
+  "version": 575,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Gold label whisky",
+        "category": "Giveaway",
+        "unit": "pcs",
+        "totalQuantity": 3,
+        "id": "6k6ljpoj",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "wine",
         "category": "Giveaway",
