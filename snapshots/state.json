@@ -1,5 +1,5 @@
 {
-  "version": 514,
+  "version": 515,
   "state": {
     "users": [
       {
@@ -1451,6 +1451,13 @@
             "quantity": 300,
             "date": "2026-12-01",
             "note": "new year gift"
+          },
+          {
+            "id": "6oe3r4np",
+            "byUserId": "u5",
+            "district": "gpo",
+            "quantity": 30,
+            "date": "2026-12-01"
           }
         ]
       },
