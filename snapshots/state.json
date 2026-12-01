@@ -1,5 +1,5 @@
 {
-  "version": 571,
+  "version": 572,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Coffee",
+        "category": "Giveaway",
+        "unit": "pcs",
+        "totalQuantity": 20,
+        "id": "zq82rmrb",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Christmas tree",
         "category": "Display",
