@@ -1,5 +1,5 @@
 {
-  "version": 496,
+  "version": 497,
   "state": {
     "users": [
       {
@@ -1225,6 +1225,13 @@
             "quantity": 3,
             "date": "2026-09-18",
             "recipient": "NID (Alazar)"
+          },
+          {
+            "id": "i4wujd8q",
+            "byUserId": "u5",
+            "district": "addis_ababa",
+            "quantity": 70,
+            "date": "2026-12-01"
           }
         ]
       },
