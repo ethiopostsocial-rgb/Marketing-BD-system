@@ -1,5 +1,5 @@
 {
-  "version": 547,
+  "version": 548,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Sticky notes",
+        "category": "Giveaway",
+        "unit": "pcs",
+        "totalQuantity": 1000,
+        "id": "l8o98e2b",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Large gift bags",
         "category": "Giveaway",
