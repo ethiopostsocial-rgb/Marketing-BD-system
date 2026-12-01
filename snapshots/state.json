@@ -1,5 +1,5 @@
 {
-  "version": 572,
+  "version": 573,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Chocolate",
+        "category": "Giveaway",
+        "unit": "pcs",
+        "totalQuantity": 13,
+        "id": "tf5woc3d",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Coffee",
         "category": "Giveaway",
