@@ -1,5 +1,5 @@
 {
-  "version": 485,
+  "version": 486,
   "state": {
     "users": [
       {
@@ -691,7 +691,15 @@
         "id": "p1puceq5",
         "createdAt": "2026-07-07",
         "createdBy": "u5",
-        "distributions": []
+        "distributions": [
+          {
+            "id": "41riolpx",
+            "byUserId": "u5",
+            "district": "addis_ababa",
+            "quantity": 23,
+            "date": "2026-12-01"
+          }
+        ]
       },
       {
         "name": "Enkutatash Flower Decor",
