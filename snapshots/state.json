@@ -1,5 +1,5 @@
 {
-  "version": 576,
+  "version": 577,
   "state": {
     "users": [
       {
@@ -576,6 +576,16 @@
     ],
     "announcements": [],
     "inventory": [
+      {
+        "name": "Kravat",
+        "category": "Giveaway",
+        "unit": "pcs",
+        "totalQuantity": 2,
+        "id": "dbaiyr92",
+        "createdAt": "2026-12-01",
+        "createdBy": "u5",
+        "distributions": []
+      },
       {
         "name": "Black label whisky",
         "category": "Giveaway",
