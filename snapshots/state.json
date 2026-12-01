@@ -1,5 +1,5 @@
 {
-  "version": 505,
+  "version": 506,
   "state": {
     "users": [
       {
@@ -1387,6 +1387,13 @@
             "date": "2026-09-18",
             "recipient": "secretary (yodit,meron,jery,eskdar)",
             "note": "1 each"
+          },
+          {
+            "id": "tqd59qn8",
+            "byUserId": "u5",
+            "district": "north_1",
+            "quantity": 6,
+            "date": "2026-12-01"
           }
         ]
       },
