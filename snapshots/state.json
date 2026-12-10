@@ -1,5 +1,5 @@
 {
-  "version": 590,
+  "version": 591,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "ለፖስት ፋይናንስ ስራ የሚውሉ ቲሸርቶች ናሙና ታይቶ አስተያየት እንዲሰጥበት ስለመጠየቅ",
+        "description": "",
+        "department": "supply_facility",
+        "dueDate": "2026-12-24",
+        "id": "98vkusdd",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-10",
+        "status": "pending"
+      },
       {
         "title": "ካምፓኒ ፕሮፋይል፣ኢንቨሎፕ እና ፎልደር እንዲታተምልን ስለመጠየቅ",
         "description": "",
