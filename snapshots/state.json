@@ -1,5 +1,5 @@
 {
-  "version": 587,
+  "version": 588,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "በአክሬሊክ የተሰሩ የቢሮ አቅጣጫ ጠቋሚ ምልክቶች ከነገጠማቸው እንዲገዙልን ስለመጠየቅ",
+        "description": "",
+        "department": "supply_facility",
+        "dueDate": "2026-12-24",
+        "id": "6n33fvse",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-10",
+        "status": "pending"
+      },
       {
         "title": "ኢትዮጵያ ቢዝነስ ሪቪው አገልግሎት ማግኘታችንን ስለማሳወቅ፣",
         "description": "",
