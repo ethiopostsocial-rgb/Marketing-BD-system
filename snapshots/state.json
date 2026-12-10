@@ -1,5 +1,5 @@
 {
-  "version": 579,
+  "version": 580,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "የድረ-ገጽ ኦዲት እና ማስተካከል ሥራ ከኢንፎርሜሽን ቴክኖሎጂ (IT) ዲፓርትመንት ጋር በጋራ ስለማከናወን",
+        "description": "IT",
+        "department": "supply_facility",
+        "dueDate": "2026-12-17",
+        "id": "5l0uxmb3",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-10",
+        "status": "pending"
+      },
       {
         "title": "ተጨማሪ የሜሽ ስቲከር (Mesh Sticker) ህትመት እና የማልበስ ስራ እንዲሰራልን ስለመጠየቅ",
         "description": "",
