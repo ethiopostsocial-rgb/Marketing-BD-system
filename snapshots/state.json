@@ -1,5 +1,5 @@
 {
-  "version": 581,
+  "version": 582,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "አዲስ ቻምበር ባዘጋጀው ዳይሬክቶሪ ላይ  አገልግሎት ማግኘታችንን ስለማሳወቅ፣",
+        "description": "",
+        "department": "supply_facility",
+        "dueDate": "2026-12-17",
+        "id": "hyim0j3h",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-10",
+        "status": "pending"
+      },
       {
         "title": "የድረ-ገጽ ኦዲት እና ማስተካከል ሥራ ከኢንፎርሜሽን ቴክኖሎጂ (IT) ዲፓርትመንት ጋር በጋራ ስለማከናወን",
         "description": "IT",
