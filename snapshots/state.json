@@ -1,5 +1,5 @@
 {
-  "version": 584,
+  "version": 585,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "የቢዝነስ ካርድ ህትመት ግዥ እንዲፈጸም ስለመጠየቅ",
+        "description": "",
+        "department": "supply_facility",
+        "dueDate": "2026-12-24",
+        "id": "vy8q9fxv",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-10",
+        "status": "pending"
+      },
       {
         "title": "አዲስ ቻምበር ባዘጋጀው ዳይሬክቶሪ ላይ  አገልግሎት ማግኘታችንን ስለማሳወቅ፣",
         "description": "",
