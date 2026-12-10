@@ -1,5 +1,5 @@
 {
-  "version": 593,
+  "version": 594,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "ለቅርንጫፎች የተዘጋጁ የላይት ቦክስ ማስታወቂያዎችን የሚሰቅል ድርጅት እንዲቀርብልን ስለመጠየቅ",
+        "description": "",
+        "department": "supply_facility",
+        "dueDate": "2026-12-24",
+        "id": "4hryfnbm",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-10",
+        "status": "pending"
+      },
       {
         "title": "ለዝግጅቶችና ለማስታወቂያ ሥራዎች የሚውሉ . የሚታጠፍ የዝግጅት ድንኳን ትልቅ የዝግጅት ጃንጥላ የቲርድሮፕ ባነር ጨርቅ ብቻ",
         "description": "",
