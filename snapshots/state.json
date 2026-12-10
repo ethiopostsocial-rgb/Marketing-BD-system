@@ -1,5 +1,5 @@
 {
-  "version": 586,
+  "version": 587,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "ኢትዮጵያ ቢዝነስ ሪቪው አገልግሎት ማግኘታችንን ስለማሳወቅ፣",
+        "description": "",
+        "department": "supply_facility",
+        "dueDate": "2026-12-24",
+        "id": "gbr9fpun",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-10",
+        "status": "pending"
+      },
       {
         "title": "የቢዝነስ ካርድ ህትመት ግዥ እንዲፈጸም ስለመጠየቅ",
         "description": "",
