@@ -1,5 +1,5 @@
 {
-  "version": 598,
+  "version": 599,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "ከዓለም አቀፉ የፖስታ ኅብረት ጋር ለሚከናወነው የሲስተም ማስተሳሰር ፕሮጀክት የሚውሉ ኮምፒውተሮች ግዥ እንዲፈቀድልን ስለመጠየቅ፣",
+        "description": "",
+        "department": "ceo",
+        "dueDate": "2027-01-25",
+        "id": "i4pfi6bi",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-15",
+        "status": "pending"
+      },
       {
         "title": "ለገና በዓል ፖስት ካርድ ህትመት ግዥ እንዲፈጸምልን ስለመጠየቅ",
         "description": "",
