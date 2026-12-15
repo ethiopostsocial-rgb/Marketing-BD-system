@@ -1,5 +1,5 @@
 {
-  "version": 596,
+  "version": 597,
   "state": {
     "users": [
       {
@@ -2191,6 +2191,16 @@
       }
     ],
     "externalRequests": [
+      {
+        "title": "ለገና በዓል ፖስት ካርድ ህትመት ግዥ እንዲፈጸምልን ስለመጠየቅ",
+        "description": "",
+        "department": "supply_facility",
+        "dueDate": "2027-01-04",
+        "id": "y1aiterm",
+        "requestedBy": "u5",
+        "requestedDate": "2026-12-15",
+        "status": "pending"
+      },
       {
         "title": "ለቅርንጫፎች የተዘጋጁ የላይት ቦክስ ማስታወቂያዎችን የሚሰቅል ድርጅት እንዲቀርብልን ስለመጠየቅ",
         "description": "",
